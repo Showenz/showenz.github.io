@@ -84,6 +84,7 @@
       </a>
 
       <nav class="nav__side nav__side--right" aria-label="Заказ">
+        <a href="#glavnoe" class="nav__new"><i aria-hidden="true"></i>Новинка</a>
         <a href="#faq">Вопросы</a>
         <a href="#" data-bot>Бот</a>
         <a href="#order" class="btn btn--primary btn--sm">Заказать</a>
@@ -101,6 +102,7 @@
       <a href="#how"><span>03</span>Как работаем</a>
       <a href="#order"><span>04</span>Заявка</a>
       <a href="#faq"><span>05</span>Вопросы</a>
+      <a href="#glavnoe" class="menu__new"><span>06</span>Бот «Главное» <em>new</em></a>
     </nav>
     <div class="menu__cats" id="menuCats"></div>
     <a href="#order" class="btn btn--primary btn--lg menu__cta">Оформить заявку <i data-icon="arrow"></i></a>
@@ -240,6 +242,81 @@
       <div class="tape tape--navy"><div class="tape__track"></div></div>
       <div class="tape tape--orange"><div class="tape__track"></div></div>
     </div>
+
+    <!-- ===================== НОВИНКА: БОТ «ГЛАВНОЕ» ===================== -->
+    <section class="section gl" id="glavnoe" aria-labelledby="glTitle">
+      <div class="container">
+        <div class="gl__box" data-reveal>
+          <div class="gl__main">
+            <span class="gl__badge"><i aria-hidden="true"></i>Новинка от Showenz</span>
+            <h2 class="gl__title" id="glTitle">Бот «Главное»<span>Вау: учебный чат сам говорит, что важно</span></h2>
+            <p class="gl__lead">Добавляешь бота в&nbsp;учебную группу — он читает переписку, а&nbsp;нейросеть выбирает только важное. Листать сотню сообщений больше не&nbsp;нужно&nbsp;😎</p>
+
+            <div class="gl__stat" role="img" aria-label="Из 347 сообщений в чате тебе приходят 4 важных">
+              <span class="gl__pair gl__pair--all"><b>347</b><small>сообщений в&nbsp;чате</small></span>
+              <i data-icon="arrow"></i>
+              <span class="gl__pair gl__pair--hot"><b>4</b><small>важных — тебе</small></span>
+            </div>
+
+            <ul class="gl__list">
+              <li>
+                <span class="gl__ico"><i data-icon="zap"></i></span>
+                <div><b>Срочное — за пару минут</b><p>«Завтра пар нет», «пару перенесли» — сразу в&nbsp;личку.</p></div>
+              </li>
+              <li>
+                <span class="gl__ico"><i data-icon="clock"></i></span>
+                <div><b>Сводка в 20:00</b><p>Переносы и&nbsp;отмены пар, смена аудитории, контрольные, сроки сдачи, объявления куратора.</p></div>
+              </li>
+              <li>
+                <span class="gl__ico"><i data-icon="eye"></i></span>
+                <div><b>Без болтовни</b><p>Мемы и&nbsp;флуд пропускает — остаётся только учёба.</p></div>
+              </li>
+            </ul>
+
+            <div class="gl__actions">
+              <a class="btn btn--primary btn--lg" href="https://t.me/glavnoe_study_bot?startgroup=add" target="_blank" rel="noopener">Добавить в группу <i data-icon="plus"></i></a>
+              <a class="btn btn--line btn--lg" href="https://t.me/glavnoe_study_bot" target="_blank" rel="noopener"><i data-icon="bot"></i>@glavnoe_study_bot</a>
+            </div>
+          </div>
+
+          <!-- телефон: болтовня гаснет, остаётся главное -->
+          <div class="gl__phone" aria-hidden="true">
+            <div class="gl__screen">
+              <div class="gl__bar">
+                <span class="gl__ava">Г</span>
+                <span><b>Главное</b><small>бот · в сети</small></span>
+              </div>
+              <div class="gl__feed">
+                <div class="gl__noise">
+                  <span style="--n:0">ахахах 😂😂</span>
+                  <span style="--n:1">кто скинет дз?</span>
+                  <span style="--n:2">мем.jpg</span>
+                  <span style="--n:3">го в столовку</span>
+                </div>
+                <span class="gl__skip">+343 сообщения пропущено</span>
+                <div class="gl__msg gl__msg--hot" style="--i:0">
+                  <em>⚡ Срочно · 2 мин назад</em>
+                  <p>Завтра 1-й пары нет — начинаем с 10:40</p>
+                  <small>учебная группа · куратор</small>
+                </div>
+                <div class="gl__msg" style="--i:1">
+                  <em>🚪 Смена аудитории</em>
+                  <p>Физика в четверг — в 214, а не в 305</p>
+                </div>
+                <div class="gl__msg gl__msg--sum" style="--i:2">
+                  <em>🌙 Сводка · 20:00</em>
+                  <ul>
+                    <li>Контрольная по математике — в пятницу</li>
+                    <li>Курсовую сдать до 18.12</li>
+                    <li>Куратор: собрание в четверг</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- ===================== КАТАЛОГ ===================== -->
     <section class="section" id="services">
@@ -516,6 +593,7 @@
           <li><a href="#how">Как работаем</a></li>
           <li><a href="#order">Заявка</a></li>
           <li><a href="#faq">Вопросы</a></li>
+          <li><a href="#glavnoe">Бот «Главное» 🔥</a></li>
         </ul>
       </div>
       <div class="footer__col">
