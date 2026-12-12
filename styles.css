@@ -943,135 +943,6 @@ input, select, textarea { font: inherit; }
 .tg__cell p { color: var(--muted); font-size: 15px; }
 
 /* =========================================================
-   НОВИНКА: БОТ «ГЛАВНОЕ»
-   ========================================================= */
-.nav__side a.nav__new { display: inline-flex; align-items: center; white-space: nowrap; color: var(--orange); }
-.nav__side a.nav__new:hover { color: var(--orange-2); }
-.nav__new i, .gl__badge i {
-  display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; vertical-align: 1px;
-  background: currentColor; animation: glPulse 1.6s ease-out infinite;
-}
-@keyframes glPulse {
-  0% { box-shadow: 0 0 0 0 color-mix(in srgb, currentColor 60%, transparent); }
-  100% { box-shadow: 0 0 0 9px transparent; }
-}
-.menu__new em {
-  margin-left: 8px; padding: 3px 7px; vertical-align: middle; background: var(--orange); color: #0b0b0b;
-  font: 700 10px/1 var(--mono); font-style: normal; letter-spacing: .12em; text-transform: uppercase;
-}
-
-.gl { overflow: hidden; }
-.gl__box {
-  position: relative;
-  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: clamp(32px, 4vw, 72px);
-  padding: clamp(24px, 4vw, 60px);
-  border: 1px solid rgba(255, 107, 26, .5);
-  background:
-    radial-gradient(70% 90% at 100% 0%, rgba(255, 107, 26, .24), transparent 60%),
-    radial-gradient(55% 70% at 0% 100%, rgba(90, 168, 255, .1), transparent 60%),
-    var(--bg-2);
-  box-shadow: 0 50px 140px -50px rgba(255, 107, 26, .55);
-}
-/* блик бежит по верхней кромке */
-.gl__box::before {
-  content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 2px; pointer-events: none;
-  background: linear-gradient(90deg, transparent, var(--orange-2), transparent) no-repeat;
-  background-size: 35% 100%; animation: glShine 3.6s linear infinite;
-}
-@keyframes glShine { from { background-position: -60% 0; } to { background-position: 160% 0; } }
-
-.gl__badge {
-  display: inline-flex; align-items: center; padding: 9px 14px;
-  background: var(--orange); color: #0b0b0b;
-  font: 700 11.5px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase;
-}
-.gl__title {
-  margin: 24px 0 18px;
-  font-size: clamp(38px, 5.6vw, 84px); font-weight: 800; line-height: .92; letter-spacing: -.03em; text-transform: uppercase;
-}
-.gl__title span {
-  display: block; margin-top: 16px;
-  font-size: clamp(16px, 1.7vw, 23px); font-weight: 600; line-height: 1.25; letter-spacing: 0; text-transform: none; color: var(--orange-2);
-}
-.gl__lead { max-width: 560px; color: #c9cbd3; font-size: clamp(15px, 1.25vw, 17.5px); }
-
-.gl__stat {
-  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; width: fit-content; max-width: 100%;
-  margin: 28px 0; padding: 16px 22px; border: 1px dashed var(--line-2);
-}
-.gl__pair { display: inline-flex; align-items: center; gap: 12px; }
-.gl__pair b { font-size: clamp(30px, 3.2vw, 44px); font-weight: 800; line-height: 1; letter-spacing: -.02em; }
-.gl__pair small { max-width: 120px; font: 500 11px/1.3 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
-.gl__pair--all b {
-  color: var(--muted); text-decoration: line-through; text-decoration-color: var(--orange); text-decoration-thickness: 3px;
-}
-.gl__pair--hot b { color: var(--orange); text-shadow: 0 0 24px rgba(255, 107, 26, .6); }
-.gl__stat .ico { width: 22px; height: 22px; flex: none; color: var(--orange); }
-
-.gl__list { display: grid; gap: 18px; margin-bottom: 34px; }
-.gl__list li { display: grid; grid-template-columns: 44px 1fr; gap: 16px; align-items: start; }
-.gl__ico { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line-2); color: var(--orange); }
-.gl__ico .ico { width: 20px; height: 20px; }
-.gl__list b { display: block; font-size: 15px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
-.gl__list p { margin-top: 4px; color: var(--muted); font-size: 14.5px; }
-.gl__actions { display: flex; flex-wrap: wrap; gap: 12px; }
-
-/* телефон */
-.gl__phone { display: grid; place-items: center; }
-.gl__screen {
-  width: min(100%, 360px); overflow: hidden;
-  border: 1px solid var(--line-2); border-radius: 30px;
-  background: #0f1219;
-  box-shadow: inset 0 0 0 6px #0a0c11, 0 40px 90px -30px rgba(0, 0, 0, .9);
-}
-.gl__bar { display: flex; align-items: center; gap: 12px; padding: 20px 20px 14px; border-bottom: 1px solid var(--line); }
-.gl__ava {
-  width: 38px; height: 38px; flex: none; display: grid; place-items: center; border-radius: 50%;
-  background: linear-gradient(135deg, var(--orange-2), var(--orange-3)); color: #0b0b0b; font-weight: 800;
-}
-.gl__bar b { display: block; font-size: 15px; line-height: 1.2; }
-.gl__bar small { color: var(--ok); font-size: 12px; }
-.gl__feed { display: flex; flex-direction: column; gap: 10px; padding: 16px 14px 22px; }
-.gl__noise { display: flex; flex-direction: column; gap: 6px; }
-.gl__noise span {
-  align-self: flex-start; padding: 7px 12px; border-radius: 14px 14px 14px 4px;
-  background: #1a1e28; color: #aeb2bd; font-size: 13px;
-}
-.gl__noise span:nth-child(even) { align-self: flex-end; border-radius: 14px 14px 4px 14px; }
-.gl__skip {
-  align-self: center; margin: 2px 0;
-  font: 500 10.5px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
-}
-.gl__msg {
-  padding: 12px 14px; border: 1px solid var(--line-2); border-radius: 16px 16px 16px 4px;
-  background: #1b2030; font-size: 14px; line-height: 1.4;
-}
-.gl__msg em {
-  display: block; margin-bottom: 4px;
-  font: 600 11px/1.3 var(--mono); font-style: normal; letter-spacing: .08em; text-transform: uppercase; color: var(--info);
-}
-.gl__msg small { display: block; margin-top: 6px; color: var(--muted); font-size: 11.5px; }
-.gl__msg ul { display: grid; gap: 3px; margin-top: 4px; }
-.gl__msg li::before { content: "• "; color: var(--orange); }
-.gl__msg--hot { border-color: var(--orange); background: linear-gradient(180deg, rgba(255, 107, 26, .18), rgba(255, 107, 26, .05)); }
-.gl__msg--hot em { color: var(--orange); }
-.gl__msg--sum em { color: var(--ok); }
-
-/* сценка: болтовня гаснет → «пропущено» → приходит главное */
-.js .gl__box:not(.is-in) .gl__skip,
-.js .gl__box:not(.is-in) .gl__msg { opacity: 0; }
-.gl__box.is-in .gl__noise span { animation: glMute .6s var(--ease) forwards; animation-delay: calc(.7s + var(--n) * .14s); }
-.gl__box.is-in .gl__skip { animation: glPop .6s var(--ease) 1.4s backwards; }
-.gl__box.is-in .gl__msg { animation: glPop .7s var(--ease) backwards; animation-delay: calc(1.8s + var(--i) * .5s); }
-.gl__box.is-in .gl__msg--hot { animation: glPop .7s var(--ease) 1.8s backwards, glRing 2.4s ease-out 2.6s infinite; }
-@keyframes glMute { to { opacity: .3; text-decoration: line-through; } }
-@keyframes glPop { from { opacity: 0; transform: translateY(16px) scale(.96); } }
-@keyframes glRing {
-  0% { box-shadow: 0 0 0 0 rgba(255, 107, 26, .45); }
-  70%, 100% { box-shadow: 0 0 0 12px rgba(255, 107, 26, 0); }
-}
-
-/* =========================================================
    ПОДВАЛ
    ========================================================= */
 .footer { position: relative; }
@@ -1118,14 +989,6 @@ input, select, textarea { font: inherit; }
   .slide__inner { grid-template-columns: 1fr 1fr; gap: 32px; }
 }
 
-/* узкий ноутбук: «Новинка» не влезает в шапку — она есть в бегущей строке и в меню */
-@media (max-width: 1180px) {
-  .nav__side { gap: 22px; }
-}
-@media (max-width: 1100px) {
-  .nav__side a.nav__new { display: none; }
-}
-
 @media (max-width: 980px) {
   :root { --nav-h: 60px; --ui-h: 64px; }
   .nav__inner { grid-template-columns: 44px 1fr 44px; gap: 12px; }
@@ -1150,7 +1013,6 @@ input, select, textarea { font: inherit; }
   .order__intro { position: static; }
   .faq { grid-template-columns: 1fr; }
   .cells { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .gl__box { grid-template-columns: 1fr; }
   .tg__cells { grid-template-columns: 1fr; }
   .tg__cell { border-right: 0; border-bottom: 1px solid var(--line-2); }
   .tg__cell:last-child { border-bottom: 0; }
@@ -1210,10 +1072,6 @@ input, select, textarea { font: inherit; }
   .cell b { font-size: 13.5px; margin-top: 16px; }
   .cell p { font-size: 13.5px; }
   .tg__head .btn { width: 100%; }
-  .gl__actions .btn { flex: 1 1 100%; }
-  .gl__stat { flex-direction: column; align-items: flex-start; gap: 8px; padding: 14px 16px; }
-  .gl__stat .ico { margin-left: 10px; transform: rotate(90deg); }
-  .gl__pair small { max-width: none; }
   .footer__grid { gap: 32px 20px; padding-block: 44px; }
   .worksite--footer { height: 110px; }
   .qa__q { font-size: 14px; padding: 20px 0; }
@@ -1232,7 +1090,6 @@ input, select, textarea { font: inherit; }
     transition-duration: .01ms !important; scroll-behavior: auto !important;
   }
   .ds { animation: none !important; }
-  .gl__box * { animation-delay: 0s !important; }
   .ds--1 { opacity: 1; }
   .is-play .bp, .is-play .sql, .site__page, .ws__dozer, .ws__truck, .ws__roller { animation: none !important; }
 }
